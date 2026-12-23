@@ -2,7 +2,7 @@
 
 Frontend game **Monopoli Kota**: monopoli multiplayer real-time yang dirancang untuk dimainkan dari HP, langsung dari browser tanpa install.
 
-Seluruh frontend adalah satu file `index.html` (HTML/CSS/JavaScript, tanpa build step). Logika permainan berjalan di server terpisah: [monopoli-backend](https://github.com/AndorePaw/monopoli-backend) (Node.js + Socket.IO).
+Seluruh frontend adalah satu file `index.html` (HTML/CSS/JavaScript, tanpa build step). Logika permainan berjalan di server terpisah: [monopoli-backend](https://github.com/andreputrawan/monopoli-backend) (Node.js + Socket.IO).
 
 ## Fitur
 
